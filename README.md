@@ -40,6 +40,7 @@ DE-CaGI is a causal gradient intervention framework that achieves debiased learn
 <p align="center">
   <sub>Overall architecture of DE-CaGI.</sub>
 </p>
+
 This paper has been published in **Medical Image Analysis**, Volume 114, 2026, Article 104226. The source code is publicly available at: 
  <a href="https://github.com/cloneiq/DE-CaGI">
     <b>https://github.com/cloneiq/DE-CaGI</b>
