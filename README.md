@@ -151,6 +151,26 @@ We welcome pull requests and issues. You can contribute by:
 - Extending DE-CaGI to new evidence supervision settings.
 - Benchmarking DE-CaGI with future SOTA Med-VQA methods.
 
+## Citation
+
+If you find this work useful, please cite:
+
+```bibtex
+@article{liu2026decagi,
+  title     = {Causal gradient intervention for debiased and evidence-grounded medical visual question answering},
+  author    = {Liu, Bing and Yang, Ziyuan and Liu, Lijun and Ding, Jiaman and Peng, Wei},
+  journal   = {Medical Image Analysis},
+  year      = {2026},
+  volume    = {114},
+  pages     = {104226},
+  issn      = {1361-8415},
+  doi       = {10.1016/j.media.2026.104226},
+  url       = {https://www.sciencedirect.com/science/article/pii/S1361841526002951},
+  publisher = {Elsevier},
+  keywords  = {Medical visual question answering; Causal learning; Evidence grounding; Gradient intervention}
+}
+```
+
 ## License
 
 This project is licensed under the **MIT License**. See the [LICENSE](https://opensource.org/license/MIT) file for details.
